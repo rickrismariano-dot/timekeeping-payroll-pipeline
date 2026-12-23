@@ -1,0 +1,28 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Payroll cutoff report</title><style>* { box-sizing: border-box; }
+@page { size: 1280px 900px; margin: 0; }
+body { font-family: Inter, "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1d2733; }
+header { background: #4a2a6b; color: #fff; padding: 16px 26px; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 4px 0 0; color: #d6c6e6; font-size: 13px; }
+main { padding: 16px 26px; }
+.cards { display: flex; gap: 10px; margin-bottom: 14px; }
+.card { flex: 1; background: #fff; border: 1px solid #dde3ea; border-radius: 6px; padding: 10px 12px; }
+.card .k { font-size: 11px; color: #5a6878; }
+.card .v { font-size: 20px; font-weight: 700; color: #4a2a6b; margin-top: 2px; }
+.grid { display: flex; gap: 14px; margin-bottom: 14px; }
+.grid section { flex: 1; }
+section { background: #fff; border: 1px solid #dde3ea; border-radius: 8px; padding: 12px 14px; }
+h2 { font-size: 14px; margin: 0 0 10px; color: #4a2a6b; }
+table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+th { text-align: left; background: #f2eef6; color: #3f3550; font-weight: 600; padding: 5px 6px; text-transform: capitalize; }
+td { padding: 4px 6px; border-bottom: 1px solid #edf0f4; }
+.note, .more { font-size: 11px; color: #6b7a8a; margin: 6px 0 0; }
+section { margin-bottom: 14px; }
+</style></head><body>
+<header><h1>Timekeeping to Payroll: Cutoff Nov 26 to Dec 10, 2026</h1><p>Raw biometric punches turned into payroll-ready hours, premiums and an HR exceptions list. Sample data only. Input checks: 0 unreadable punch rows, 0 unknown badge IDs.</p></header>
+<main><div class="cards"><div class="card"><div class="k">Employees</div><div class="v">25</div></div><div class="card"><div class="k">Gross pay (cutoff)</div><div class="v">PHP 213,987.60</div></div><div class="card"><div class="k">Overtime paid</div><div class="v">37.5 h</div></div><div class="card"><div class="k">Night diff hours</div><div class="v">434.33 h</div></div><div class="card"><div class="k">Exceptions for HR</div><div class="v">39</div></div></div>
+<section><h2>Top 10 employees by gross pay</h2><table><thead><tr><th>emp id</th><th>name</th><th>department</th><th>days present</th><th>reg hours</th><th>ot hours</th><th>nd hours</th><th>late min</th><th>gross pay</th></tr></thead><tbody><tr><td>E015</td><td>Ofelia Tan</td><td>Security</td><td>12</td><td>94.21</td><td>0.0</td><td>94.21</td><td>100</td><td>12,632.42</td></tr><tr><td>E025</td><td>Yuri Gonzales</td><td>Security</td><td>12</td><td>95.07</td><td>0.0</td><td>95.07</td><td>56</td><td>11,809.75</td></tr><tr><td>E005</td><td>Eva Garcia</td><td>Security</td><td>11</td><td>87.34</td><td>1.5</td><td>87.34</td><td>40</td><td>10,859.77</td></tr><tr><td>E020</td><td>Tina Robles</td><td>Security</td><td>9</td><td>70.09</td><td>3.0</td><td>70.09</td><td>44</td><td>9,995.53</td></tr><tr><td>E011</td><td>Kaye Aquino</td><td>Warehouse</td><td>10</td><td>79.75</td><td>2.5</td><td>0.0</td><td>15</td><td>9,560.69</td></tr><tr><td>E008</td><td>Hans Torres</td><td>Operations</td><td>9</td><td>71.21</td><td>2.5</td><td>0.0</td><td>16</td><td>9,532.70</td></tr><tr><td>E002</td><td>Bong Reyes</td><td>Operations</td><td>9</td><td>71.02</td><td>3.0</td><td>0.0</td><td>8</td><td>9,311.62</td></tr><tr><td>E010</td><td>Jomar Dela Cruz</td><td>Security</td><td>11</td><td>87.62</td><td>0.0</td><td>87.62</td><td>23</td><td>9,068.19</td></tr><tr><td>E023</td><td>Wally Ong</td><td>Operations</td><td>8</td><td>62.64</td><td>7.0</td><td>0.0</td><td>82</td><td>8,931.37</td></tr><tr><td>E012</td><td>Lito Bautista</td><td>Warehouse</td><td>9</td><td>71.32</td><td>0.0</td><td>0.0</td><td>41</td><td>8,923.50</td></tr></tbody></table></section>
+<div class="grid"><section><h2>Exceptions to review before payroll</h2><table><thead><tr><th>Emp</th><th>Date</th><th>Issue</th><th>Detail</th></tr></thead><tbody><tr><td>E001</td><td>2026-12-09</td><td>Late 30+ min</td><td>41 min late</td></tr><tr><td>E003</td><td>2026-12-02</td><td>Late 30+ min</td><td>41 min late</td></tr><tr><td>E004</td><td>2026-11-26</td><td>Unapproved overtime</td><td>2 h worked past shift end</td></tr><tr><td>E004</td><td>2026-12-03</td><td>Late 30+ min</td><td>41 min late</td></tr><tr><td>E004</td><td>2026-12-05</td><td>Missing punch</td><td>Only one punch; hours held until HR confirms</td></tr><tr><td>E007</td><td>2026-11-26</td><td>Absent</td><td></td></tr><tr><td>E007</td><td>2026-12-01</td><td>Unapproved overtime</td><td>2.5 h worked past shift end</td></tr><tr><td>E007</td><td>2026-12-07</td><td>Late 30+ min</td><td>41 min late</td></tr><tr><td>E008</td><td>2026-12-04</td><td>Missing punch</td><td>Only one punch; hours held until HR confirms</td></tr></tbody></table>
+<p class="note">39 in total, all in exceptions.csv</p></section>
+<section style="flex:0.55"><h2>Exceptions by type</h2><table><tbody><tr><td>Late 30+ min</td><td>18</td></tr><tr><td>Unapproved overtime</td><td>10</td></tr><tr><td>Absent</td><td>6</td></tr><tr><td>Missing punch</td><td>5</td></tr></tbody></table><h2 style="margin-top:14px">Day status count</h2><table><tbody><tr><td>Present</td><td>225</td></tr><tr><td>Rest day</td><td>85</td></tr><tr><td>Holiday (not worked)</td><td>46</td></tr><tr><td>Absent</td><td>6</td></tr><tr><td>Missing punch</td><td>5</td></tr><tr><td>Worked rest day</td><td>4</td></tr><tr><td>Worked holiday</td><td>2</td></tr><tr><td>Worked special day</td><td>2</td></tr></tbody></table></section></div>
+</main></body></html>

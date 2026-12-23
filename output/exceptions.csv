@@ -1,0 +1,40 @@
+emp_id,date,issue,detail
+E001,2026-12-09,Late 30+ min,41 min late
+E003,2026-12-02,Late 30+ min,41 min late
+E004,2026-11-26,Unapproved overtime,2 h worked past shift end
+E004,2026-12-03,Late 30+ min,41 min late
+E004,2026-12-05,Missing punch,Only one punch; hours held until HR confirms
+E007,2026-11-26,Absent,
+E007,2026-12-01,Unapproved overtime,2.5 h worked past shift end
+E007,2026-12-07,Late 30+ min,41 min late
+E008,2026-12-04,Missing punch,Only one punch; hours held until HR confirms
+E008,2026-12-08,Unapproved overtime,1 h worked past shift end
+E008,2026-12-10,Unapproved overtime,2 h worked past shift end
+E009,2026-12-02,Late 30+ min,41 min late
+E012,2026-12-01,Unapproved overtime,2 h worked past shift end
+E012,2026-12-01,Late 30+ min,41 min late
+E013,2026-12-01,Missing punch,Only one punch; hours held until HR confirms
+E015,2026-11-27,Unapproved overtime,1 h worked past shift end
+E015,2026-12-02,Late 30+ min,41 min late
+E015,2026-12-03,Late 30+ min,41 min late
+E016,2026-12-01,Unapproved overtime,2 h worked past shift end
+E016,2026-12-02,Late 30+ min,41 min late
+E016,2026-12-07,Absent,
+E017,2026-12-03,Absent,
+E017,2026-12-10,Late 30+ min,41 min late
+E018,2026-12-03,Absent,
+E018,2026-12-07,Late 30+ min,41 min late
+E019,2026-12-02,Late 30+ min,41 min late
+E020,2026-11-26,Late 30+ min,41 min late
+E020,2026-11-27,Missing punch,Only one punch; hours held until HR confirms
+E020,2026-11-29,Absent,
+E021,2026-12-07,Missing punch,Only one punch; hours held until HR confirms
+E022,2026-11-27,Unapproved overtime,1.5 h worked past shift end
+E022,2026-12-02,Late 30+ min,41 min late
+E022,2026-12-04,Late 30+ min,41 min late
+E023,2026-12-03,Absent,
+E023,2026-12-04,Late 30+ min,41 min late
+E023,2026-12-10,Late 30+ min,41 min late
+E024,2026-11-26,Unapproved overtime,1 h worked past shift end
+E025,2026-12-06,Late 30+ min,41 min late
+E025,2026-12-09,Unapproved overtime,1.5 h worked past shift end
