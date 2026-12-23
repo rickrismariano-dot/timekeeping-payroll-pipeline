@@ -1,0 +1,20 @@
+* { box-sizing: border-box; }
+@page { size: 1280px 900px; margin: 0; }
+body { font-family: Inter, "Segoe UI", Arial, sans-serif; margin: 0; background: #f4f6f9; color: #1d2733; }
+header { background: #4a2a6b; color: #fff; padding: 16px 26px; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 4px 0 0; color: #d6c6e6; font-size: 13px; }
+main { padding: 16px 26px; }
+.cards { display: flex; gap: 10px; margin-bottom: 14px; }
+.card { flex: 1; background: #fff; border: 1px solid #dde3ea; border-radius: 6px; padding: 10px 12px; }
+.card .k { font-size: 11px; color: #5a6878; }
+.card .v { font-size: 20px; font-weight: 700; color: #4a2a6b; margin-top: 2px; }
+.grid { display: flex; gap: 14px; margin-bottom: 14px; }
+.grid section { flex: 1; }
+section { background: #fff; border: 1px solid #dde3ea; border-radius: 8px; padding: 12px 14px; }
+h2 { font-size: 14px; margin: 0 0 10px; color: #4a2a6b; }
+table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+th { text-align: left; background: #f2eef6; color: #3f3550; font-weight: 600; padding: 5px 6px; text-transform: capitalize; }
+td { padding: 4px 6px; border-bottom: 1px solid #edf0f4; }
+.note, .more { font-size: 11px; color: #6b7a8a; margin: 6px 0 0; }
+section { margin-bottom: 14px; }
